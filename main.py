@@ -1,10 +1,10 @@
-from DataLoader_Resnet import CustomImageDataset
-from Resnet_Backbone import Resnet
+# from DataLoader_Resnet import CustomImageDataset
+# from Resnet_Backbone import Resnet
 from get_image_paths import get_image_paths  # your helper function
 import numpy as np
-import torch
-from torchvision import transforms
-from torch.utils.data import DataLoader
+# import torch
+# from torchvision import transforms
+# from torch.utils.data import DataLoader
 import pickle
 import utils
 
